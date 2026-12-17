@@ -83,8 +83,8 @@ See classic @einstein
 
 <table>
   <tr>
-    <td align="center"><img src="gallery/cycle-false.png" width="220" alt="cycle: false"><br><strong>cycle: false</strong></td>
-    <td align="center"><img src="gallery/cycle-true.png" width="220" alt="cycle: true"><br><strong>cycle: true</strong></td>
+    <td align="center"><img src="gallery/cycle-false.png" width="400" alt="cycle: false"><br><strong>cycle: false</strong></td>
+    <td align="center"><img src="gallery/cycle-true.png" width="400" alt="cycle: true"><br><strong>cycle: true</strong></td>
   </tr>
 </table>
 
@@ -109,7 +109,7 @@ The original package [numberingx] uses this license so does `numerado`.
 
 [numberingx]: https://github.com/edhebi/numberingx
 [Edhebi]: https://github.com/edhebi
-[BgPiel]: https://github.com/edhebi/numberingx/pull/4
+[PgBiel]: https://github.com/edhebi/numberingx/pull/4
 [me]: https://github.com/edhebi/numberingx/pull/5
 [CSS Counter Styles]: https://www.w3.org/TR/css-counter-styles-3/
 [Ready-made Counter Styles]: https://www.w3.org/TR/predefined-counter-styles/
