@@ -64,7 +64,7 @@
 /// Exported functions
 /// The function for direct numbering.
 #let format(fmt, styles: (:), cycle: false, ..nums) = process-format(
-  parse-format-to-specs(fmt, builtin-styles + styles),
+  parse-format-to-styles(fmt, builtin-styles + styles),
   cycle: cycle,
   ..nums,
 )
