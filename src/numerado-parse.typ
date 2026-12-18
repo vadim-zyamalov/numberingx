@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: CC0-1.0
 
-#import "numerado-vars.typ": allow-negative, system-list
+#import "numerado-vars.typ": allow-negative, range-min, system-list
 #import "numerado-func.typ": *
 
 /// Parse a style object into a specification dictionary
